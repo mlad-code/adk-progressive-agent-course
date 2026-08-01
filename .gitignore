@@ -1,0 +1,12 @@
+# Worktrees directory for live demos
+.worktrees/
+
+# Python / General ignores
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+dist/
+build/
+*.egg-info/
