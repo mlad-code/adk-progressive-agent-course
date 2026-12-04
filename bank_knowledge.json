@@ -1,0 +1,92 @@
+{
+  "credit_cards": [
+    {
+      "item_id": "cc-plat-visa",
+      "title": "Credit One Bank Platinum Visa",
+      "details": "Our popular credit card offering cash back rewards on everyday purchases such as groceries, gas, and mobile phone services. Includes free online credit score tracking.",
+      "eligibility": "Available to individuals with rebuilding to good credit. Must be 18 years or older with a valid Social Security Number.",
+      "rates": "Variable APR ranging from 23.99% to 29.99% based on creditworthiness. Annual fee from $0 to $99.",
+      "tags": ["credit card", "visa", "cash back", "platinum", "rewards", "credit score"]
+    },
+    {
+      "item_id": "cc-wander-card",
+      "title": "Credit One Bank Wander Card",
+      "details": "A travel-oriented rewards card earning points on flights, hotels, and dining, with flexible redemption options for travel bookings and gift cards.",
+      "eligibility": "Requires average to good credit standing. Open to U.S. residents aged 18+.",
+      "rates": "Variable APR of 25.99% to 29.99%. $95 annual fee.",
+      "tags": ["travel", "wander", "dining", "hotels", "flights", "rewards", "points"]
+    }
+  ],
+  "checking_savings": [
+    {
+      "item_id": "cs-hysa",
+      "title": "Credit One Bank High-Yield Savings Account",
+      "details": "A federally insured online savings account with competitive APY rates designed to help your deposits grow faster with no monthly maintenance fees.",
+      "eligibility": "Open to existing and new customers. Minimum initial deposit of $100 required.",
+      "rates": "4.35% APY (Annual Percentage Yield) variable rate. $0 monthly maintenance fee.",
+      "tags": ["savings", "hysa", "interest", "apy", "deposit", "no fee"]
+    },
+    {
+      "item_id": "cs-checking",
+      "title": "Credit One Bank Premium Checking Account",
+      "details": "Full-service digital checking account with free nationwide ATM access at Allpoint network ATMs, mobile check deposit, and instant transaction alerts.",
+      "eligibility": "Available to U.S. residents 18+. Requires online application and identity verification.",
+      "rates": "0.10% APY on account balances over $1,000. $0 monthly fee with qualifying direct deposit.",
+      "tags": ["checking", "debit", "atm", "direct deposit", "mobile deposit", "allpoint"]
+    }
+  ],
+  "loans_mortgages": [
+    {
+      "item_id": "lm-auto-refi",
+      "title": "Credit One Bank Auto Refinance Loans",
+      "details": "Refinance an existing auto loan from another lender to lower your monthly payments or reduce your interest rate. Fast online pre-qualification without impacting your credit score.",
+      "eligibility": "Vehicle must be 10 model years old or newer with under 120,000 miles. Current loan balance between $7,500 and $50,000.",
+      "rates": "Fixed APR starting at 6.49% for qualified applicants. Loan terms from 36 to 72 months.",
+      "tags": ["auto", "car", "refinance", "loan", "vehicle", "rates"]
+    },
+    {
+      "item_id": "lm-personal-loan",
+      "title": "Credit One Bank Unsecured Personal Loan",
+      "details": "Fixed-rate personal loans for debt consolidation, home improvements, or unexpected major expenses with predictable monthly installments.",
+      "eligibility": "Credit approval required. Loan amounts from $2,000 to $25,000.",
+      "rates": "Fixed APR ranging from 10.99% to 24.99% depending on credit profile and term.",
+      "tags": ["personal loan", "debt consolidation", "fixed rate", "installment", "borrowing"]
+    }
+  ],
+  "transfers_payments": [
+    {
+      "item_id": "tp-online-billpay",
+      "title": "Online Bill Pay & Transfers",
+      "details": "Schedule recurring or one-time bill payments directly from your checking or credit account. Set up external bank transfers securely through our mobile app or online portal.",
+      "eligibility": "Available to all enrolled online banking and mobile app users.",
+      "rates": "No transaction fees for ACH bank transfers or standard domestic bill pay.",
+      "tags": ["bill pay", "transfers", "ach", "payments", "mobile app", "recurring"]
+    },
+    {
+      "item_id": "tp-wire-transfer",
+      "title": "Domestic Wire Transfers",
+      "details": "Send secure, same-day electronic funds transfers to other financial institutions within the United States. Request submitted before 2:00 PM EST process on the same business day.",
+      "eligibility": "Available on active checking and savings accounts in good standing.",
+      "rates": "$25 outgoing domestic wire fee; $0 for incoming domestic wire transfers.",
+      "tags": ["wire", "transfer", "same day", "electronic funds", "outgoing", "incoming"]
+    }
+  ],
+  "security_faqs": [
+    {
+      "item_id": "sf-report-fraud",
+      "title": "Reporting Lost/Stolen Cards & Fraudulent Transactions",
+      "details": "If your card is lost, stolen, or you recognize unauthorized charges, instantly lock your card via the Credit One mobile app or call our 24/7 Fraud Protection hotline immediately.",
+      "eligibility": "All cardholders and account holders are protected under Zero Fraud Liability.",
+      "rates": "$0 liability for unauthorized transactions reported promptly.",
+      "tags": ["fraud", "lost card", "stolen", "unauthorized", "lock card", "hotline", "security"]
+    },
+    {
+      "item_id": "sf-zero-liability",
+      "title": "Zero Fraud Liability & Security Alerts",
+      "details": "You are never responsible for unauthorized charges made on your card. Enable customizable SMS and push notifications for transactions, balance thresholds, and account login alerts.",
+      "eligibility": "Standard benefit for all Credit One Bank personal and credit accounts.",
+      "rates": "Free security service (standard carrier messaging rates may apply for SMS).",
+      "tags": ["zero liability", "protection", "alerts", "notifications", "sms", "security"]
+    }
+  ]
+}
